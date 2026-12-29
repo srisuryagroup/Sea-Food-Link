@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start file routes and shared seafood UI in src/components/seafoods for consistent navigation and branding.
+- Share Zod enquiry validation between the browser and a server function; return only a WhatsApp URL without storing submissions to respect the requested no-database architecture.
