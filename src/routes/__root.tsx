@@ -83,10 +83,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "AquaLink Seafoods" },
-      { name: "description", content: "Fresh fish & prawns, bulk supply. Connecting seafood buyers and sellers across Andhra Pradesh." },
+      { name: "description", content: "From Indian Seafood Markets to Global Markets. Pan India seafood sourcing, international trade and worldwide export enquiries." },
       { name: "author", content: "AquaLink Seafoods" },
       { property: "og:title", content: "AquaLink Seafoods" },
-      { property: "og:description", content: "Fresh fish & prawns, bulk supply. Connecting seafood buyers and sellers across Andhra Pradesh." },
+      { property: "og:description", content: "From Indian Seafood Markets to Global Markets. Pan India seafood sourcing, international trade and worldwide export enquiries." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
 
