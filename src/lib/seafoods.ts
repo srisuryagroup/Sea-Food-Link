@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import seafoodAsset from '@/assets/sea-food-link-seafood.asset.json';
+import seafoodAsset from '@/assets/fresh-seafood-selection.jpg.asset.json';
 export const seafoodImage = seafoodAsset.url;
 export const products = [
   {name:'Vannamei Prawns', category:'Prawns', detail:'Count per kg • On enquiry', icon:'prawn'},

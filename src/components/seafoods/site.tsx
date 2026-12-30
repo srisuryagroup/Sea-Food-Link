@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router';
-import logoAsset from '@/assets/sea-food-link-logo.png.asset.json';
+import logoAsset from '@/assets/sea-food-link-uploaded-logo.png.asset.json';
 import { useEffect, useState } from 'react';
 import { ArrowUpRight, Menu, X, Phone, MapPin, Fish, Shell, Waves } from 'lucide-react';
 export function WhatsAppIcon({size=20}:{size?:number}) {return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.5L3 20.5l1.4-5a8.4 8.4 0 1 1 16.1-3.9Z" stroke="currentColor" strokeWidth="1.7"/><path d="M8.3 7.5c-.7.4-1 1.1-.7 2.1.8 2.8 3 5 5.8 5.8 1 .3 1.7 0 2.1-.7l.5-1-2.7-1.3-.8 1c-1.4-.6-2.5-1.7-3.1-3.1l1-.8L9 7l-.7.5Z" fill="currentColor"/></svg>}
