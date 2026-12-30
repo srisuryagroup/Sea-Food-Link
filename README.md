@@ -1,6 +1,6 @@
 # Sea Food Link
 
-Build a mobile-first website for "AquaLink Seafoods", a seafood middleman in Andhra Pradesh, India, connecting buyers and sellers. Tagline: "Fresh fish & prawns, bulk supply".
+Build a mobile-first website for "Sea Food Link", a seafood middleman in Andhra Pradesh, India, connecting buyers and sellers. Tagline: "Fresh fish & prawns, bulk supply".
 
 LOGO: a simple SVG with a fish and a prawn forming a circle, navy blue and teal, with the name beside it. Use it in the header, footer and favicon.
 
